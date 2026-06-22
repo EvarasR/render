@@ -1,14 +1,12 @@
-__pycache__/
-*.pyc
-db.sqlite3
-media/
-*.sqlite3
-*.log
-.env
-venv/
-@entornoVirtual/
-env/
-.DS_Store
-.idea/
+```
+# Dependencies
+node_modules/
+
+# Editors
 .vscode/
-staticfiles/
+
+# Environment
+.env
+.env.local
+*.env.*
+```

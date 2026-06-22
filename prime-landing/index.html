@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime - Membresía Premium</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amazon+Ember:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <span class="logo-text">prime</span>
+                    <span class="logo-tag">video</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#beneficios">Beneficios</a></li>
+                    <li><a href="#planes">Planes</a></li>
+                    <li><a href="#contenido">Contenido</a></li>
+                    <li><a href="#testimonios">Testimonios</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="btn-login" onclick="showLoginModal()">Iniciar Sesión</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Entretenimiento sin límites</h1>
+            <p class="hero-subtitle">Películas, series y mucho más. Todo en un solo lugar.</p>
+            <div class="hero-cta">
+                <button class="btn-primary" onclick="scrollToSection('planes')">Prueba Gratis 30 Días</button>
+                <button class="btn-secondary" onclick="scrollToSection('beneficios')">Saber Más</button>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Beneficios Section -->
+    <section id="beneficios" class="benefits-section">
+        <div class="container">
+            <h2 class="section-title">Beneficios Prime</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <h3>Streaming Ilimitado</h3>
+                    <p>Acceso a miles de películas y series exclusivas sin publicidad.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Envíos Gratis</h3>
+                    <p>Envíos gratuitos en millones de productos de Amazon.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Prime Music</h3>
+                    <p>Música sin anuncios y playlists exclusivas.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Prime Reading</h3>
+                    <p>Acceso ilimitado a libros, revistas y más.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planes Section -->
+    <section id="planes" class="plans-section">
+        <div class="container">
+            <h2 class="section-title">Elige tu Plan</h2>
+            <div class="plans-grid">
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>Básico</h3>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">0</span>
+                            <span class="period">/mes</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Catálogo limitado</li>
+                        <li><i class="fas fa-check"></i> Con publicidad</li>
+                        <li><i class="fas fa-check"></i> Calidad HD</li>
+                        <li><i class="fas fa-times"></i> Sin envíos gratis</li>
+                        <li><i class="fas fa-times"></i> Sin Prime Music</li>
+                    </ul>
+                    <button class="btn-plan" onclick="selectPlan('basico')">Seleccionar</button>
+                </div>
+                <div class="plan-card featured">
+                    <div class="plan-badge">Más Popular</div>
+                    <div class="plan-header">
+                        <h3>Prime</h3>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">9.99</span>
+                            <span class="period">/mes</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Catálogo completo</li>
+                        <li><i class="fas fa-check"></i> Sin publicidad</li>
+                        <li><i class="fas fa-check"></i> Calidad 4K UHD</li>
+                        <li><i class="fas fa-check"></i> Envíos gratis</li>
+                        <li><i class="fas fa-check"></i> Prime Music incluido</li>
+                        <li><i class="fas fa-check"></i> Prime Reading</li>
+                    </ul>
+                    <button class="btn-plan btn-plan-primary" onclick="selectPlan('prime')">Comenzar Prueba Gratis</button>
+                </div>
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>Anual</h3>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">99</span>
+                            <span class="period">/año</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Todos los beneficios Prime</li>
+                        <li><i class="fas fa-check"></i> Ahorra 2 meses</li>
+                        <li><i class="fas fa-check"></i> Calidad 4K UHD</li>
+                        <li><i class="fas fa-check"></i> Envíos gratis</li>
+                        <li><i class="fas fa-check"></i> Contenido exclusivo</li>
+                    </ul>
+                    <button class="btn-plan" onclick="selectPlan('anual')">Seleccionar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contenido Section -->
+    <section id="contenido" class="content-section">
+        <div class="container">
+            <h2 class="section-title">Contenido Exclusivo</h2>
+            <div class="content-slider">
+                <div class="content-track">
+                    <div class="content-item">
+                        <img src="https://picsum.photos/400/600?random=1" alt="Serie 1">
+                        <div class="content-info">
+                            <h4>The Boys</h4>
+                            <p>Temporada 4 Disponible</p>
+                        </div>
+                    </div>
+                    <div class="content-item">
+                        <img src="https://picsum.photos/400/600?random=2" alt="Serie 2">
+                        <div class="content-info">
+                            <h4>The Marvelous Mrs. Maisel</h4>
+                            <p>Serie Completa</p>
+                        </div>
+                    </div>
+                    <div class="content-item">
+                        <img src="https://picsum.photos/400/600?random=3" alt="Serie 3">
+                        <div class="content-info">
+                            <h4>Jack Ryan</h4>
+                            <p>Nueva Temporada</p>
+                        </div>
+                    </div>
+                    <div class="content-item">
+                        <img src="https://picsum.photos/400/600?random=4" alt="Serie 4">
+                        <div class="content-info">
+                            <h4>The Wheel of Time</h4>
+                            <p>Episodios Nuevos</p>
+                        </div>
+                    </div>
+                    <div class="content-item">
+                        <img src="https://picsum.photos/400/600?random=5" alt="Serie 5">
+                        <div class="content-info">
+                            <h4>Reacher</h4>
+                            <p>Temporada 2</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios Section -->
+    <section id="testimonios" class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">Lo Que Dicen Nuestros Usuarios</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"La mejor inversión en entretenimiento. El catálogo es increíble y la calidad es insuperable."</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/50?img=1" alt="Usuario">
+                        <div>
+                            <h4>Carlos Mendoza</h4>
+                            <span>Usuario Prime desde 2022</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Los envíos gratis solos ya valen la pena, pero todo el contenido extra es una bendición."</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/50?img=5" alt="Usuario">
+                        <div>
+                            <h4>Ana García</h4>
+                            <span>Usuario Prime desde 2021</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"Excelente servicio. Las series originales son de primer nivel. Totalmente recomendado."</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/50?img=8" alt="Usuario">
+                        <div>
+                            <h4>Miguel Torres</h4>
+                            <span>Usuario Prime desde 2023</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Prime</h4>
+                    <ul>
+                        <li><a href="#">Acerca de</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Prensa</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ayuda</h4>
+                    <ul>
+                        <li><a href="#">Centro de Ayuda</a></li>
+                        <li><a href="#">Contacto</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Términos</a></li>
+                        <li><a href="#">Privacidad</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Prime Video Demo. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeLoginModal()">&times;</span>
+            <h2>Demo Users - Select Account</h2>
+            <div class="demo-users">
+                <div class="demo-user-card" onclick="loginUser('admin')">
+                    <div class="user-avatar admin">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <div class="user-info">
+                        <h4>Admin User</h4>
+                        <p>admin@prime.demo</p>
+                        <span class="badge badge-admin">Administrador</span>
+                    </div>
+                </div>
+                <div class="demo-user-card" onclick="loginUser('prime1')">
+                    <div class="user-avatar prime">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <div class="user-info">
+                        <h4>María González</h4>
+                        <p>maria@prime.demo</p>
+                        <span class="badge badge-prime">Prime Member</span>
+                        <small>Expira: 15/12/2025</small>
+                    </div>
+                </div>
+                <div class="demo-user-card" onclick="loginUser('prime2')">
+                    <div class="user-avatar prime">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <div class="user-info">
+                        <h4>Juan Pérez</h4>
+                        <p>juan@prime.demo</p>
+                        <span class="badge badge-prime">Prime Member</span>
+                        <small>Expira: 20/03/2025</small>
+                    </div>
+                </div>
+                <div class="demo-user-card" onclick="loginUser('basic')">
+                    <div class="user-avatar basic">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="user-info">
+                        <h4>Laura Martínez</h4>
+                        <p>laura@prime.demo</p>
+                        <span class="badge badge-basic">Cuenta Básica</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Modal -->
+    <div id="dashboardModal" class="modal dashboard-modal">
+        <div class="modal-content dashboard-content">
+            <span class="close-modal" onclick="closeDashboardModal()">&times;</span>
+            <div id="dashboardContainer"></div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
